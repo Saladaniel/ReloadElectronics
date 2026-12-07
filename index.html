@@ -949,13 +949,20 @@
               class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-sky-600 transition-colors"></textarea>
           </div>
 
-          <!-- Terms agreement -->
-          <div class="p-3 bg-white rounded-xl border border-slate-200">
+          <!-- Terms agreement & ACL Repair Notice -->
+          <div class="p-3.5 bg-white rounded-xl border border-slate-200 space-y-2">
+            <p class="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 leading-relaxed">
+              <strong>ACL Data Notice:</strong> Repairs may result in loss of saved games, profiles, or user data —
+              please back up your console before drop-off or mail-in.
+            </p>
             <label class="flex items-start gap-2.5 cursor-pointer">
               <input type="checkbox" name="termsAccepted" value="Yes" required class="mt-0.5 text-sky-600 rounded border-slate-300 focus:ring-0">
-              <span class="text-xs text-slate-600">
-                I understand that Reload Electronics offers a <strong>No Fix, No Fee</strong> policy on unrepairable
-                units and that repairs include a <strong>90-Day Warranty</strong>.
+              <span class="text-xs text-slate-600 leading-relaxed">
+                I agree to the
+                <a href="terms.html" target="_blank" rel="noopener"
+                  class="text-sky-700 font-semibold underline hover:text-sky-800">Terms &amp; Conditions and Australian Consumer Law Repair Notice</a>,
+                including the <strong>No Fix, No Fee</strong> policy (standard repairs), <strong>$25 diagnostic fee</strong>
+                (Service 03), and <strong>90-Day Warranty</strong> (in addition to my ACL rights).
               </span>
             </label>
           </div>
@@ -1147,6 +1154,12 @@
         <!-- Contact & Location -->
         <div class="space-y-2 font-mono text-[11px]">
           <div class="text-white font-bold text-xs uppercase tracking-wider font-sans">Bench Lab Info</div>
+          <p class="text-slate-300 font-semibold">
+            Reload Electronics Repair
+          </p>
+          <p class="text-slate-400">
+            ABN: 34 367 410 114
+          </p>
           <p class="flex items-center gap-2 text-slate-300">
             <i data-lucide="mail" class="w-3.5 h-3.5 text-sky-400"></i>
             <a href="mailto:support@reloadelectronics.com"
@@ -1168,13 +1181,14 @@
       <div
         class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-slate-500 font-mono text-[11px]">
         <div>
-          &copy; <span id="currentYear"></span> Reload Electronics. All rights reserved. Not affiliated with Sony,
+          &copy; <span id="currentYear"></span> Reload Electronics Repair (ABN 34 367 410 114). All rights reserved. Not affiliated with Sony,
           Microsoft, or Nintendo.
         </div>
         <div class="flex items-center gap-4">
           <span class="text-emerald-400 flex items-center gap-1">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Lab Status: Open
           </span>
+          <a href="terms.html" class="hover:text-white transition-colors">Terms &amp; ACL Notice</a>
           <a href="#hero" class="hover:text-white transition-colors">Back to Top &uarr;</a>
         </div>
       </div>
